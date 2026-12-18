@@ -1,2 +1,8 @@
 # Material del curso (solo local)
 dominio-*/**/*.pdf
+dominio-*/**/*.xlsx
+dominio-*/**/*.docx
+dominio-*/**/*.pptx
+
+# Temporales del generador de PDFs
+pdfs/tmp*/

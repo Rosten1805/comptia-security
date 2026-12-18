@@ -55,7 +55,9 @@ def build(section_dir: Path, domain: str, section: str, browser: str):
     body = header + "\n\n".join(prepare(p) for p in topics)
     OUT.mkdir(exist_ok=True)
     pdf = OUT / f"{section_dir.name}.pdf"
-    with tempfile.TemporaryDirectory() as tmp:
+    # Mantener los temporales dentro del proyecto permite ejecutar el generador
+    # también en entornos restringidos a la carpeta de trabajo.
+    with tempfile.TemporaryDirectory(dir=OUT) as tmp:
         src, html = Path(tmp, "in.md"), Path(tmp, "out.html")
         src.write_text(body, encoding="utf-8")
         subprocess.run(

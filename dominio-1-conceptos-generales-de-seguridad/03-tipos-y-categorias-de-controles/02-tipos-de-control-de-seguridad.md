@@ -76,5 +76,8 @@ Las 4 categorías están en [Categorías de control](01-categorias-de-control-de
 <details>
 <summary>Respuestas</summary>
 
-1. Compensatorio 2. Detectivo 3. Disuasorio 4. Correctivo
+1. Compensatorio
+2. Detectivo
+3. Disuasorio
+4. Correctivo
 </details>

@@ -2,6 +2,11 @@
 
 Apuntes personales de estudio para la certificación CompTIA Security+ SY0-701.
 
+## PDFs por sección
+
+En [pdfs/](pdfs/) hay un PDF por sección con los apuntes ya completados, para estudiar o imprimir.
+Para regenerarlos: `python scripts/build_pdfs.py` (requiere pandoc y Chrome/Edge).
+
 ## Índice
 
 ### Sección 1: Sobre el curso

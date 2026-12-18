@@ -88,5 +88,7 @@ La autorización no es solo una decisión digital; se apoya en las 4 capas. Ejem
 <details>
 <summary>Respuestas</summary>
 
-1. Gestión 2. Operativo 3. Técnico
+1. Gestión
+2. Operativo
+3. Técnico
 </details>

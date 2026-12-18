@@ -1,0 +1,1 @@
+# Roles: propietarios, custodios, controladores

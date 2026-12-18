@@ -1,0 +1,1 @@
+# Arquitecturas centralizadas vs. descentralizadas

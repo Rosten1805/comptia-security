@@ -1,0 +1,1 @@
+# Listas permitidas de aplicaciones

@@ -40,8 +40,13 @@ def has_content(md: Path):
     return len(lines) > 1
 
 
+# Chrome incrusta los emojis en color como fuentes Type3 que muchos visores
+# (p. ej. PDF.js antiguos) no saben renderizar.
+EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍]+ ?")
+
+
 def prepare(md: Path):
-    text = md.read_text(encoding="utf-8")
+    text = EMOJI.sub("", md.read_text(encoding="utf-8"))
     text = re.sub(r"^# (.+)$", rf"# \1 {{#{md.stem} .topic}}", text, count=1, flags=re.M)
     text = re.sub(r"\]\(([\w-]+)\.md\)", r"](#\1)", text)
     return text.replace("<details>", "<details open>")

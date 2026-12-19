@@ -49,6 +49,7 @@ def prepare(md: Path):
     text = EMOJI.sub("", md.read_text(encoding="utf-8"))
     text = re.sub(r"^# (.+)$", rf"# \1 {{#{md.stem} .topic}}", text, count=1, flags=re.M)
     text = re.sub(r"\]\(([\w-]+)\.md\)", r"](#\1)", text)
+    text = re.sub(r"\[([^\]]+)\]\([^)]+\.md\)", r"\1", text)
     return text.replace("<details>", "<details open>")
 
 

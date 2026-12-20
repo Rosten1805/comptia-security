@@ -3,6 +3,8 @@ dominio-*/**/*.pdf
 dominio-*/**/*.xlsx
 dominio-*/**/*.docx
 dominio-*/**/*.pptx
+dominio-*/**/*.png
+dominio-*/**/*.jpg
 
 # Temporales del generador de PDFs
 pdfs/tmp*/

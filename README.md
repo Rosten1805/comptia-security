@@ -7,6 +7,11 @@ Apuntes personales de estudio para la certificación CompTIA Security+ SY0-701.
 En [pdfs/](pdfs/) hay un PDF por sección con los apuntes ya completados, para estudiar o imprimir.
 Para regenerarlos: `python scripts/build_pdfs.py` (requiere pandoc y Chrome/Edge).
 
+## Hojas de repaso por dominio
+
+En [repaso/](repaso/) hay un resumen condensado de cada dominio (tablas y frases cortas, con todos los temas y una lista de trampas de examen al final), en `.md` y en PDF listo para imprimir.
+Para regenerar los PDFs: `python scripts/build_repaso.py`.
+
 ## Índice
 
 ### Sección 1: Sobre el curso
